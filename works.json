@@ -1,0 +1,35 @@
+[
+  {
+    "id": "w01",
+    "title": "未命名作品 01",
+    "type": "video",
+    "status": "制作中",
+    "year": "2026",
+    "cover": "assets/ph-01.svg",
+    "media": "",
+    "desc": "占位说明。这里写 40-60 字：做了什么、用什么工具做的、解决了什么问题、结果如何。不要写感受，写事实。",
+    "tags": ["像素动画", "MV"]
+  },
+  {
+    "id": "w02",
+    "title": "未命名作品 02",
+    "type": "image",
+    "status": "排队中",
+    "year": "2026",
+    "cover": "assets/ph-02.svg",
+    "media": "",
+    "desc": "占位说明。作品没做完时，这一栏写你打算怎么做、卡在哪一步、预计什么时候出。空着比编造好。",
+    "tags": ["视觉", "实验"]
+  },
+  {
+    "id": "w03",
+    "title": "未命名作品 03",
+    "type": "text",
+    "status": "构思阶段",
+    "year": "2027",
+    "cover": "assets/ph-03.svg",
+    "media": "",
+    "desc": "占位说明。type 可以填 video / image / text / code，决定弹层里用什么方式展示。",
+    "tags": ["概念"]
+  }
+]
