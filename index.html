@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lorenzod</title>
+<meta name="description" content="个人作品页。">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230a0a0b'/><rect x='5' y='5' width='6' height='6' fill='%238ad8ff'/></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">lorenzod</a>
+    <nav>
+      <a href="#works">作品</a>
+      <a href="#about">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏：改文案就在这里 ============ -->
+  <section class="wrap hero">
+    <p class="kicker">personal index</p>
+    <h1>lorenzod<span class="cursor"></span></h1>
+    <p class="lead">
+      这里放还没成型的东西。<strong>像素、动态图形</strong>，偶尔写点代码让画面动起来。
+    </p>
+    <div class="status">
+      <span class="dot"></span>作品整理中 · <span id="work-count">3</span> 项进行中
+    </div>
+  </section>
+
+  <!-- ============ 作品 ============ -->
+  <section id="works" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>作品</h2>
+        <span class="dim" style="font-size:.74rem;letter-spacing:.1em">selected works</span>
+      </div>
+      <div id="grid" class="grid"></div>
+      <p class="hint">加作品：把媒体文件放进 assets/，在 works.json 里加一条，刷新即可。</p>
+    </div>
+  </section>
+
+  <!-- ============ 关于 ============ -->
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于</h2>
+        <span class="dim" style="font-size:.74rem;letter-spacing:.1em">about</span>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            在南昌。白天是别的身份，晚上做点画面上的事。
+            <span class="hl">这个站点不承担解释我是谁的义务</span>，它只收集我做过的东西。
+          </p>
+          <p>
+            喜欢有颗粒感的东西：低分辨率的色彩、机械的节奏、被压缩过的声音。
+            做作品优先于写介绍，所以这里会一直比自我介绍更新得快。
+          </p>
+          <p>
+            想聊点什么，写信给我。不接商务，但接受一切奇怪的想法。
+          </p>
+        </div>
+        <dl class="meta">
+          <dt>doing</dt><dd>像素动画 / 动态图形</dd>
+          <dt>tools</dt><dd>Aseprite, After Effects</dd>
+          <dt>based</dt><dd>Nanchang, CN</dd>
+          <dt>mail</dt><dd><a href="mailto:hello@lorenzod.com">hello@lorenzod.com</a></dd>
+          <dt>elsewhere</dt><dd><a href="#" rel="me">GitHub</a> · <a href="#">小红书</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>lorenzod</span>
+    <span class="dim">built by hand · 2026</span>
+  </div>
+</footer>
+
+<!-- ============ 作品弹层 ============ -->
+<dialog id="detail">
+  <div class="dlg-head">
+    <h3 id="dlg-title"></h3>
+    <button class="dlg-close" type="button" onclick="document.getElementById('detail').close()">esc</button>
+  </div>
+  <div id="dlg-body" class="dlg-body"></div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
